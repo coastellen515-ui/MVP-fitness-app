@@ -5,7 +5,7 @@ import FastImage from 'react-native-fast-image';
 import screenNames from '../constants/navigation';
 import colors from '../constants/colors';
 
-function Exercise({navigation, route}) {
+const Exercise = ({navigation, route}) => {
   const {exName, exDescription, exImage} = route.params;
   return (
     <SafeAreaView>
