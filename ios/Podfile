@@ -3,12 +3,12 @@ require_relative '../node_modules/@react-native-community/cli-platform-ios/nativ
 
 platform :ios, '10.0'
 
-target 'ProjectThree' do
+target 'ShifuWorkout' do
   config = use_native_modules!
 
   use_react_native!(:path => config["reactNativePath"])
 
-  target 'ProjectThreeTests' do
+  target 'ShifuWorkoutTests' do
     inherit! :complete
     # Pods for testing
   end
@@ -17,16 +17,16 @@ target 'ProjectThree' do
   #
   # Note that if you have use_frameworks! enabled, Flipper will not work and
   # you should disable these next few lines.
-  use_flipper!({ 'Flipper-Folly' => '2.3.0' })
+  use_flipper!
   post_install do |installer|
     flipper_post_install(installer)
   end
 end
 
-target 'ProjectThree-tvOS' do
-  # Pods for ProjectThree-tvOS
+target 'ShifuWorkout-tvOS' do
+  # Pods for ShifuWorkout-tvOS
 
-  target 'ProjectThree-tvOSTests' do
+  target 'ShifuWorkout-tvOSTests' do
     inherit! :search_paths
     # Pods for testing
   end
